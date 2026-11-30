@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연필지방법원 · 감사 판결 선고</title>
+<meta name="description" content="「너희들은 변호됐다」 2부 마감 기념 감사 판결서 — 도서출판 연필 이벤트 페이지">
+<meta property="og:title" content="연필지방법원 · 감사 판결 선고">
+<meta property="og:description" content="당신의 이름으로 판결서가 발부되었습니다.">
+<meta property="og:image" content="https://pencilprism.github.io/defended/verdict/assets/cover.jpg">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../assets/logo-scales.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b1b1b; --ink-2:#4a4a4a; --muted:#8a8a8a; --line:#d9d6cf;
+  --paper:#fbfaf7; --bg:#efede8; --accent:#1b1b1b; --gold:#a8873b;
+  --serif:"Noto Serif KR",serif; --sans:"Noto Sans KR",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo{width:52px;height:52px;object-fit:contain;color:var(--ink);flex:none}
+.brand b{display:block;font-family:var(--serif);font-size:18px;letter-spacing:.02em}
+.brand small{display:block;color:var(--muted);font-size:12px;letter-spacing:.08em}
+.motto{font-family:var(--serif);font-size:12px;letter-spacing:.18em;color:var(--muted)}
+
+/* hero */
+.hero{position:relative;background:#e9e9e7;overflow:hidden}
+.hero img{display:block;width:100%;max-height:360px;object-fit:cover;object-position:center 40%}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 20px 18px;background:linear-gradient(transparent,rgba(239,237,232,.96) 60%)}
+.hero h1{margin:0;font-family:var(--serif);font-size:clamp(22px,4.2vw,34px);font-weight:700;letter-spacing:-.01em}
+.hero p{margin:4px 0 0;color:var(--ink-2);font-size:14px}
+
+/* cards */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px;margin:24px 0}
+.step{font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:700;margin-bottom:6px}
+h2{font-family:var(--serif);font-size:22px;margin:0 0 14px}
+
+/* search */
+.search{display:flex;gap:8px;flex-wrap:wrap}
+.search input{flex:1 1 220px;min-width:0;font:inherit;font-size:17px;padding:12px 14px;border:1px solid #bdb8ad;border-radius:4px;background:#fff;color:var(--ink)}
+.search input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.btn{font:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{opacity:.88}
+.hint{margin-top:10px;font-size:14px;color:var(--ink-2)}
+.hint button{font:inherit;background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;cursor:pointer}
+.hint-ok{margin-top:6px;font-size:14px;color:var(--gold);min-height:1.2em}
+.err{margin-top:10px;color:#b3261e;font-size:14px;min-height:1.2em}
+
+/* case */
+.hidden{display:none}
+.reveal{animation:rise .5s ease-out}
+@keyframes rise{from{opacity:.0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reveal{animation:none}}
+dl.info{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin:0}
+dl.info dt{color:var(--muted);font-size:14px}
+dl.info dd{margin:0;font-weight:500}
+.timeline{list-style:none;margin:20px 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 16px 20px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.timeline li.done::before{background:var(--ink)}
+.timeline time{display:block;font-size:13px;color:var(--muted)}
+.timeline b{font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+
+/* judgment paper */
+.paper{background:#fff;border:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.04),0 12px 30px -18px rgba(0,0,0,.25);padding:56px clamp(20px,6vw,72px);font-family:var(--serif);font-size:16px;line-height:1.95;color:#111}
+.paper .court{text-align:center;font-weight:700;font-size:18px;letter-spacing:.45em;padding-left:.45em}
+.paper .court.sub{font-size:16.5px;margin-top:6px}
+.paper .title{text-align:center;font-weight:700;font-size:30px;letter-spacing:.6em;margin:6px 0 28px;padding-left:.6em}
+.paper table.meta{border-collapse:collapse;margin-bottom:18px}
+.paper table.meta th{text-align:justify;text-align-last:justify;width:6em;font-weight:400;padding:2px 24px 2px 0;vertical-align:top}
+.paper table.meta td{padding:2px 0}
+.paper hr{border:0;border-top:1px solid #222;margin:18px 0 26px}
+.paper h3{text-align:center;font-size:19px;letter-spacing:.8em;padding-left:.8em;margin:40px 0 18px}
+.paper h4{font-size:16.5px;margin:28px 0 8px}
+.paper h5{font-size:16px;margin:20px 0 6px}
+.paper p{margin:0 0 14px}
+.paper ol.order{margin:0;padding-left:1.4em}
+.paper ol.order li{margin-bottom:6px}
+.paper blockquote{margin:8px 0 12px;padding:2px 0 2px 16px;border-left:3px solid #c9c4b8;color:#333;font-size:15.5px}
+.paper figure{margin:16px 0 18px}
+.paper figure img{width:100%;height:auto;display:block;border:1px solid #eee}
+.paper figcaption{text-align:center;font-size:13px;color:#666;margin-top:6px;font-family:var(--sans)}
+.paper .colophon{display:grid;grid-template-columns:auto auto 1fr;gap:0 18px;margin:8px 0 16px 1em}
+.paper ul.plain{list-style:none;padding:0;margin:0 0 14px}
+.paper ul.plain li::before{content:"- "}
+.paper .sign{margin-top:36px;border-top:1px solid #222;padding-top:20px}
+.paper .sign .date{text-align:center;margin-bottom:22px}
+.paper .sign .who{text-align:right}
+.paper .sign .who b{display:block}
+.paper .stamp{display:inline-block;margin-left:10px;width:58px;height:58px;border:2.5px solid #b3261e;color:#b3261e;border-radius:6px;font-size:11px;line-height:1.15;font-weight:700;vertical-align:middle;padding-top:9px;text-align:center;transform:rotate(-6deg);opacity:.85}
+
+.paper .sign .who .nm{position:relative;display:inline-block;margin:6px 0 16px}
+.stamp-img{display:none;position:absolute;right:-8px;top:50%;width:64px;height:64px;transform:translateY(-50%);object-fit:contain;opacity:.88;mix-blend-mode:multiply;pointer-events:none}
+.has-img+.stamp-img{display:inline-block}
+.has-img{display:none!important}
+footer{padding:28px 0 48px;color:var(--muted);font-size:13px;text-align:center}
+footer p{margin:4px 0}
+
+@media (max-width:560px){
+  .motto{display:none}
+  .card{padding:22px 18px}
+  dl.info{grid-template-columns:88px 1fr}
+  .paper{font-size:15px;padding:36px 18px}
+  .paper .title{font-size:26px}
+}
+@media print{
+  header,.hero,#lookup,footer,.actions{display:none!important}
+  body{background:#fff}
+  .card{border:0;padding:0;margin:0}
+  .paper{box-shadow:none;border:0}
+}
+
+.reason p.line{opacity:0;transition:opacity 1.2s ease}
+.reason p.line.on{opacity:1}
+.paper .order-text{font-weight:600}
+.stamp-img{display:inline-block;opacity:0;transform:translateY(-50%) scale(1.8) rotate(-12deg);transition:opacity .25s ease-out,transform .25s ease-out}
+.stamp-img.on{opacity:.88;transform:translateY(-50%) rotate(-4deg)}
+#tools{display:none}
+/* PDF pages (off-screen) */
+#pdfHost{position:fixed;left:-10000px;top:0}
+#pdfHost{--serif:'Batang','바탕','BatangChe','AppleMyungjo','Noto Serif KR',serif;--sans:'Dotum','돋움','DotumChe','Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+.pg{width:794px;height:1123px;background:#fff;position:relative;padding:70px 78px 0;box-sizing:border-box;font-family:var(--serif);color:#111;font-size:15px;line-height:1.95}
+.pg .body{height:850px;overflow:hidden}
+.pg .c1{text-align:center;font-family:var(--sans);font-weight:700;font-size:19px;letter-spacing:.5em;padding-left:.5em;line-height:1.6}
+.pg .c2{text-align:center;font-family:var(--sans);font-weight:700;font-size:34px;letter-spacing:1.1em;padding-left:1.1em;margin:14px 0 22px}
+.pg table{border-collapse:collapse;margin:0 0 10px 0}
+.pg th{text-align:justify;text-align-last:justify;width:5.2em;font-weight:400;padding:3px 34px 3px 0;vertical-align:top}
+.pg td{padding:3px 0}
+.pg hr{border:0;border-top:1px solid #222;margin:14px 0 20px}
+.pg h3{text-align:center;font-family:var(--sans);font-size:18px;font-weight:700;letter-spacing:1.2em;padding-left:1.2em;margin:26px 0 14px}
+.pg p{margin:0 0 12px;text-align:justify}
+.pg .sg{margin-top:22px;border-top:1px solid #222;padding-top:18px}
+.pg .sg .d{text-align:center;margin-bottom:20px}
+.pg .sg .w{text-align:right;line-height:2;position:relative;padding-right:26px}
+.pg .sg .w b{font-family:var(--sans);font-weight:700}
+.pg .sg .w img{position:absolute;right:0;top:-8px;width:68px;height:auto;opacity:.8}
+.pg .box{position:absolute;left:78px;right:78px;bottom:78px;border:1px solid #222;padding:8px 12px;font-family:var(--sans);font-size:11.5px;line-height:1.65;color:#222}
+.pg .num{position:absolute;left:0;right:0;bottom:44px;text-align:center;font-family:var(--sans);font-size:12px;color:#333}
+
+.back{margin:18px 0 -6px;font-size:14px}.back a{color:var(--ink-2);text-decoration:none}.back a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="../">
+      <img class="logo" src="../assets/logo-scales.png" alt="" aria-hidden="true">
+      <span><b>연필지방법원</b><small>독자참여재판부 · 감사 판결 선고</small></span>
+    </a>
+    <span class="motto">FIAT JUSTITIA RUAT CAELUM</span>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="../assets/cover.jpg" alt="「너희들은 변호됐다」 양장본이 나란히 꽂힌 모습">
+  <div class="cap wrap">
+    <h1>감사 판결 선고</h1>
+    <p>「너희들은 변호됐다」 2부 마감을 맞아, 끝까지 함께해 주신 분께 판결서를 발부합니다.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="back"><a href="../">← 사건 목록</a></p>
+
+  <section class="card" id="lookup">
+    <div class="step">STEP 1</div>
+    <h2>피고인 성명 기재</h2>
+    <form class="search" id="form" autocomplete="off">
+      <input id="name" maxlength="12" placeholder="성명을 입력해 주세요" aria-label="성명">
+      <button class="btn" type="submit">선고</button>
+    </form>
+    <div class="hint">귀하에 대한 사건의 판결이 확정되었습니다. 성명을 기재하시면 판결서가 발부됩니다.</div>
+  </section>
+
+  <section class="card hidden" id="judgment" style="padding:0;border:0;background:none">
+    <article class="paper" id="doc">
+      <div class="court">연필지방법원</div>
+      <div class="court sub">독자참여재판부</div>
+      <div class="title">판결</div>
+      <table class="meta">
+        <tr><th>사건</th><td id="caseNo"></td></tr>
+        <tr><th>피고인</th><td id="defName"></td></tr>
+        <tr><th>변호인</th><td>변호사 차주한, 변호사 강민재</td></tr>
+        <tr><th>증인</th><td>작가 백산</td></tr>
+        <tr><th>판결선고</th><td class="today"></td></tr>
+      </table>
+      <hr>
+
+      <h3>주문</h3>
+      <p class="order-text" id="order"></p>
+
+      <h3>이유</h3>
+  <div class="reason" id="reason">
+    <p class="line">피고인 {N}은(는) 1부 공판 개시 이후 2부 마감에 이르기까지, 누구의 소환도 받지 아니하였음에도 자발적으로 이 법정의 방청석에 출석하였으며, 그 출석은 중단 없이 계속되었음이 기록상 명백하다.</p>
+    <p class="line">피고인은 택배 상자의 개봉에 앞서 완충재를 쓰다듬는 행위, 일곱 권의 병렬 배치를 위하여 책장 한 칸을 사전에 비워 두는 행위, 책등을 따라 이어지는 그림을 장시간 응시하는 행위를 반복하였다. 또한 매주 수요일 새 소식을 기다렸고, 은닉된 큐알코드를 끝내 찾아내어 사진관 방명록에 성명을 기재하였다. 본 법정은 위 각 행위를 모두 증거로 채택한다.</p>
+    <p class="line">피고인은 이 책을 수령하기 위하여 지금까지 생존해 온 것 같다는 취지로 진술하였고, 본 법정은 위 진술의 신빙성을 인정한다. 아울러 피고인의 응원과 이 이야기의 완주 사이에는 사회통념상 상당인과관계가 존재하는바, 피고인의 응원이 없었더라면 이 법정은 지금 이 자리에 이르지 못하였을 가능성이 매우 크다.</p>
+    <p class="line">변호란 한 사람의 편에 서서 그를 대신하여 말해 주는 일이다. 본 법정은 피고인이 그동안 이 이야기의 변호인이었음을 확인한다.</p>
+    <p class="line">이에 주문과 같이 판결한다. 이 판결의 효력에는 기간의 정함이 없으며, 올겨울 피고인이 2부를 수령하는 날 다시 확인된다. 아울러 2부까지 받으려면 더 살아 있어야겠다는 피고인의 진술을 받아들여, 피고인에게 그날까지 건강을 유지할 것과 특히 감기에 걸리지 아니할 것을 명한다.</p>
+    <p class="line">이상으로 판결을 마친다.</p>
+  </div>
+
+      <div class="sign">
+        <div class="date today"></div>
+        <div class="who"><b><span class="nm">연필지방법원 독자참여재판부<img class="stamp-img" id="seal" src="../assets/seal-judgment.png" alt="" aria-hidden="true"></span></b>연필 드림</div>
+      </div>
+    </article>
+    <div class="actions" id="tools" style="justify-content:center;margin:20px 0 4px">
+      <button class="btn" type="button" id="save">판결서 PDF 내려받기</button>
+      <button class="btn ghost" type="button" onclick="window.print()">인쇄하기</button>
+      <button class="btn ghost" type="button" id="share">링크 복사</button>
+      <button class="btn ghost" type="button" id="again">다시 선고</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>이 판결서는 「너희들은 변호됐다」 2부 주문 마감일(2026. 11. 9.)을 기념하여 발부되었습니다.</p>
+  <p>이 페이지는 도서출판 연필이 만든 이벤트 페이지이며, 실제 법원·국가기관과 관련이 없습니다.</p>
+  <p>© 도서출판 연필</p>
+</footer>
+
+<div id="pdfHost" aria-hidden="true"></div>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  function josa(w,a,b){ const c=w.charCodeAt(w.length-1); if(c<0xAC00||c>0xD7A3) return a+'('+b+')'; return ((c-0xAC00)%28)?a:b; }
+  function caseNo(n){ let h=0; for(const ch of n) h=(h*31+ch.charCodeAt(0))>>>0; return '2026독참119-'+(1000+h%9000); }
+  function today(){ const d=new Date(2026,10,9); return d.getFullYear()+'. '+(d.getMonth()+1)+'. '+d.getDate()+'.'; }
+
+  function render(name){
+    const eun=josa(name,'은','는');
+    $('caseNo').innerHTML = caseNo(name)+'<br>「너희들은 변호됐다」 2부 마감';
+    $('defName').textContent = name;
+    document.querySelectorAll('.today').forEach(e=>e.textContent=today());
+    $('order').textContent = '피고인 '+name+eun+' 무죄. 피고인이 보내 준 응원에 대하여 본 법정은 감사를 선고한다. 너희들은, 변호됐다.';
+    document.querySelectorAll('#reason p').forEach(p=>{
+      if(!p.dataset.tpl) p.dataset.tpl=p.textContent;
+      p.textContent=p.dataset.tpl.replace(/\{N\}은\(는\)/g,name+eun).replace(/\{N\}/g,name);
+      p.classList.remove('on');
+    });
+    $('seal').classList.remove('on'); $('tools').style.display='none';
+    const j=$('judgment'); j.classList.remove('hidden'); j.classList.add('reveal');
+    setTimeout(()=>j.scrollIntoView({behavior:'smooth',block:'start'}),50);
+    const lines=document.querySelectorAll('#reason p');
+    lines.forEach((p,i)=>setTimeout(()=>p.classList.add('on'),1200+i*1300));
+    setTimeout(()=>{ $('seal').classList.add('on'); $('tools').style.display='flex'; }, 1200+lines.length*1300+500);
+  }
+
+  $('form').addEventListener('submit', e=>{
+    e.preventDefault();
+    const name=$('name').value.trim(); if(!name){ $('name').focus(); return; }
+    try{ history.replaceState(null,'','?n='+encodeURIComponent(name)); }catch(_){}
+    render(name);
+  });
+  $('again').onclick=()=>{
+    $('judgment').classList.add('hidden'); $('name').value='';
+    try{ history.replaceState(null,'',location.pathname); }catch(_){}
+    window.scrollTo({top:0,behavior:'smooth'}); $('name').focus();
+  };
+  $('share').onclick=()=>{
+    const url=location.origin+location.pathname;
+    (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject())
+      .then(()=>{ $('share').textContent='복사됨'; setTimeout(()=>$('share').textContent='링크 복사',1500); })
+      .catch(()=>prompt('주소를 복사하세요',url));
+  };
+  const NOTE='※ 이 판결서는 연필지방법원 독자참여재판부가 「너희들은 변호됐다」 2부 주문 마감일을 기념하여 발부한 것입니다. 이 판결은 선고와 함께 확정되었으며, 불복은 2부를 읽고 남겨 주시는 서평으로 갈음합니다. 끝까지 함께해 주셔서 감사합니다.';
+  function esc(t){ return t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+  function blocks(){
+    const b=[];
+    b.push('<div class="c1">연 필 지 방 법 원</div><div class="c1">독 자 참 여 재 판 부</div><div class="c2">판결</div>');
+    b.push(document.querySelector('#doc table.meta').outerHTML.replace('class="meta"','').replace('<br>','&nbsp;&nbsp;&nbsp;'));
+    b.push('<hr>');
+    b.push('<h3>주문</h3><p>'+esc($('order').textContent)+'</p>');
+    const rs=[...document.querySelectorAll('#reason p')].map(p=>'<p>'+esc(p.textContent)+'</p>');
+    b.push('<h3>이유</h3>'+rs[0]); rs.slice(1).forEach(x=>b.push(x));
+    b.push('<div class="sg"><div class="d">2026. 11. 9.</div><div class="w"><b>연필지방법원 독자참여재판부</b><br>연필 드림<img src="../assets/seal-judgment.png" alt=""></div></div>');
+    return b;
+  }
+  function newPage(host){
+    const pg=document.createElement('div'); pg.className='pg';
+    pg.innerHTML='<div class="body"></div><div class="box">'+NOTE+'</div><div class="num"></div>';
+    host.appendChild(pg); return pg;
+  }
+  async function makePdf(){
+    const host=$('pdfHost'); host.innerHTML='';
+    let pg=newPage(host), body=pg.querySelector('.body');
+    for(const h of blocks()){
+      const w=document.createElement('div'); w.innerHTML=h; body.appendChild(w);
+      if(body.scrollHeight>body.clientHeight && body.children.length>1){
+        body.removeChild(w); pg=newPage(host); body=pg.querySelector('.body'); body.appendChild(w);
+      }
+    }
+    const pages=[...host.querySelectorAll('.pg')];
+    pages.forEach((p,i)=>p.querySelector('.num').textContent=(i+1)+' / '+pages.length);
+    await document.fonts.ready;
+    const pdf=new window.jspdf.jsPDF({unit:'pt',format:'a4'});
+    for(let i=0;i<pages.length;i++){
+      const c=await html2canvas(pages[i],{scale:2,backgroundColor:'#ffffff',useCORS:true});
+      if(i) pdf.addPage();
+      pdf.addImage(c.toDataURL('image/jpeg',0.92),'JPEG',0,0,595.28,841.89);
+    }
+    pdf.save('2026독참119_판결서_'+$('defName').textContent+'.pdf');
+    host.innerHTML='';
+  }
+  $('save').onclick=async()=>{
+    if(!window.html2canvas||!window.jspdf){ window.print(); return; }
+    const b=$('save'), t=b.textContent; b.textContent='판결서 발부 중…'; b.disabled=true;
+    try{ await makePdf(); } catch(e){ console.error(e); window.print(); }
+    b.textContent=t; b.disabled=false;
+  };
+  let q=null; try{ q=new URLSearchParams(location.search).get('n'); }catch(_){}
+  if(q){ $('name').value=q; render(q); }
+})();
+</script>
+</body>
+</html>
