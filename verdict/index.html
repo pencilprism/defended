@@ -35,9 +35,9 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .motto{font-family:var(--serif);font-size:12px;letter-spacing:.18em;color:var(--muted)}
 
 /* hero */
-.hero{position:relative;background:#e9e9e7;overflow:hidden}
-.hero img{display:block;width:100%;max-height:360px;object-fit:cover;object-position:center 40%}
-.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 20px 18px;background:linear-gradient(transparent,rgba(239,237,232,.96) 60%)}
+.hero{background:var(--bg);overflow:hidden}
+.hero img{display:block;width:100%;height:auto;margin:0 auto;padding-top:14px}
+.hero .cap{border-top:2px solid var(--ink);padding-top:20px;text-align:center;max-width:none}
 .hero h1{margin:0;font-family:var(--serif);font-size:clamp(22px,4.2vw,34px);font-weight:700;letter-spacing:-.01em}
 .hero p{margin:4px 0 0;color:var(--ink-2);font-size:14px}
 
@@ -137,6 +137,14 @@ footer p{margin:4px 0}
 .docket .kd{grid-area:kd;font-size:13px;color:var(--muted)}
 .docket time{grid-area:tm;font-size:13px;color:var(--ink-2);white-space:nowrap;align-self:center}
 .new{font-style:normal;font-family:var(--sans);font-size:10px;font-weight:700;color:#fff;background:#b3261e;border-radius:2px;padding:1px 4px;margin-left:4px;vertical-align:2px}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-top:22px}
+.tabs a{flex:0 0 auto;padding:12px 18px 11px;font-weight:700;font-size:15px;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.js .tabpanel[hidden]{display:none}
+.exhibits .kd{font-size:13px;color:var(--muted)}
+.exhibits a{grid-template-columns:110px 1fr auto}
+.exhibits .go{grid-area:tm;font-size:13px;color:var(--ink-2);white-space:nowrap;align-self:center}
 @media (max-width:560px){.docket a{grid-template-columns:1fr auto;grid-template-areas:"no tm" "nm nm" "kd kd"}}
 </style>
 </head>
@@ -152,7 +160,7 @@ footer p{margin:4px 0}
 </header>
 
 <div class="hero">
-  <img src="assets/cover.jpg" alt="「너희들은 변호됐다」 1·2부 양장본 열두 권이 나란히 꽂힌 모습">
+  <img src="assets/spine-illustration.webp" width="2400" height="758" alt="「너희들은 변호됐다」 1권부터 12권까지 책등에 이어지는 일러스트. 시계 위에 선 정의의 여신과 여섯 인물, FIAT JUSTITIA RUAT CAELUM 문구">
   <div class="cap wrap">
     <h1>판결서 열람실</h1>
     <p>「너희들은 변호됐다」 독자참여재판부가 선고한 판결과 결정을 열람할 수 있습니다.</p>
@@ -160,6 +168,13 @@ footer p{margin:4px 0}
 </div>
 
 <main class="wrap">
+
+  <nav class="tabs" role="tablist" aria-label="열람실 메뉴">
+    <a href="#verdicts" role="tab" id="t-verdicts" aria-controls="verdicts" aria-selected="true">판결서</a>
+    <a href="#evidence" role="tab" id="t-evidence" aria-controls="evidence" aria-selected="false">증거물 보관실</a>
+  </nav>
+
+  <div class="tabpanel" id="verdicts" role="tabpanel" aria-labelledby="t-verdicts">
 
   <section class="card latest">
     <div class="step">최신 결정 · 2026. 12. 19.</div>
@@ -192,6 +207,33 @@ footer p{margin:4px 0}
         <span class="kd">판결</span><time>2026. 10. 7.</time></a></li>
     </ul>
   </section>
+  </div>
+
+  <div class="tabpanel" id="evidence" role="tabpanel" aria-labelledby="t-evidence">
+  <section class="card">
+    <div class="step">증거물 보관실</div>
+    <h2>이 사건의 증거물</h2>
+    <p class="hint" style="margin:-6px 0 16px">재판 기록 밖에 남은 흔적들입니다. 누르면 증거물이 있는 곳으로 이동합니다.</p>
+    <ul class="docket exhibits">
+      <li><a href="../daebak-office/">
+        <span class="no">증 제1호</span>
+        <span class="nm">대박흥신소 홈페이지</span>
+        <span class="kd">2010년 그대로 남아 있는 흥신소 누리집</span><span class="go">열람 →</span></a></li>
+      <li><a href="../daebak-photo/">
+        <span class="no">증 제2호</span>
+        <span class="nm">대박칼라사진관 · 1997</span>
+        <span class="kd">하이텔 시절의 사진관 게시판</span><span class="go">열람 →</span></a></li>
+      <li><a href="../daebak-photo-2010/">
+        <span class="no">증 제3호</span>
+        <span class="nm">대박칼라사진관 · 2010</span>
+        <span class="kd">미재단 원판 귀퉁이에 숨어 있던 홈페이지</span><span class="go">열람 →</span></a></li>
+      <li><a href="../answered/">
+        <span class="no">증 제4호</span>
+        <span class="nm">너희들은 답변됐다</span>
+        <span class="kd">마법의 천칭이 대신 답해 드립니다</span><span class="go">열람 →</span></a></li>
+    </ul>
+  </section>
+  </div>
 
 </main>
 
@@ -200,6 +242,28 @@ footer p{margin:4px 0}
   <p>© 도서출판 연필 (Pencil Prism Inc.)</p>
 </footer>
 
+<script>
+  // 판결서 / 증거물 보관실 탭 (#evidence 로 바로 열 수 있음)
+  (function(){
+    document.documentElement.classList.add("js");
+    var ids=["verdicts","evidence"];
+    function show(id){
+      if(ids.indexOf(id)<0) id="verdicts";
+      ids.forEach(function(k){
+        document.getElementById(k).hidden=(k!==id);
+        document.getElementById("t-"+k).setAttribute("aria-selected",k===id?"true":"false");
+      });
+    }
+    ids.forEach(function(k){
+      document.getElementById("t-"+k).addEventListener("click",function(e){
+        e.preventDefault(); show(k);
+        history.replaceState(null,"",k==="evidence"?"#evidence":location.pathname+location.search);
+      });
+    });
+    addEventListener("hashchange",function(){show(location.hash.slice(1))});
+    show(location.hash.slice(1));
+  })();
+</script>
 <script>
   // 예전 감사 판결 공유 링크(?n=이름)로 들어온 분은 이름이 들어간 판결서로 바로 안내
   (function(){
