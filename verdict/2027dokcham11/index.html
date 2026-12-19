@@ -202,7 +202,7 @@ footer p{margin:4px 0}
     <div class="actions" style="justify-content:center;margin:20px 0 4px">
       <a class="btn" href="2027dokcham11.pdf" download="2027독참11_결정서.pdf">결정서 PDF 내려받기</a>
       <button class="btn ghost" type="button" onclick="window.print()">인쇄하기</button>
-      <a class="btn ghost" id="ridiLink" href="https://ridibooks.com/event/101103" target="_blank" rel="noopener">방청하기</a>
+      <a class="btn ghost" id="ridiLink" href="https://ridibooks.com/event/101490" target="_blank" rel="noopener">방청하기</a>
     </div>
   </section>
 </main>
@@ -217,7 +217,7 @@ footer p{margin:4px 0}
     const show = () => img.previousElementSibling.classList.add("has-img");
     if (img.complete && img.naturalWidth) show(); else img.addEventListener("load", show);
   });
-  // 리디 웹툰 작품 주소를 여기에 넣어 주세요(12/31 22시 오픈 후). 비워 두면 리디 웹툰 캘린더(이벤트 101103)로 연결됩니다.
+  // 리디 웹툰 작품 주소를 여기에 넣어 주세요(12/31 22시 오픈 후). 비워 두면 리디 이벤트 101490으로 연결됩니다.
   const RIDI_URL = "";
   const a = document.getElementById("ridiLink");
   if (RIDI_URL) a.href = RIDI_URL;
