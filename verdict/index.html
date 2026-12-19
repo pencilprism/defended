@@ -155,28 +155,35 @@ footer p{margin:4px 0}
   <img src="assets/cover.jpg" alt="「너희들은 변호됐다」 1·2부 양장본 열두 권이 나란히 꽂힌 모습">
   <div class="cap wrap">
     <h1>판결서 열람실</h1>
-    <p>「너희들은 변호됐다」 독자참여재판부가 선고한 판결을 열람할 수 있습니다.</p>
+    <p>「너희들은 변호됐다」 독자참여재판부가 선고한 판결과 결정을 열람할 수 있습니다.</p>
   </div>
 </div>
 
 <main class="wrap">
 
   <section class="card latest">
-    <div class="step">최신 판결 · 2026. 11. 9.</div>
-    <h2>2026독참119　2부 마감 사건 <span class="tag">감사 판결</span></h2>
-    <p style="margin:0 0 14px;color:var(--ink-2)">성명을 기재하시면 당신의 이름으로 판결서가 발부됩니다.</p>
-    <form class="search" id="nameForm" autocomplete="off">
-      <input id="nameIn" maxlength="12" placeholder="성명을 입력해 주세요" aria-label="성명">
-      <button class="btn" type="submit">판결서 발부</button>
-    </form>
+    <div class="step">최신 결정 · 2026. 12. 19.</div>
+    <h2>2027독참11　웹툰화 사건 <span class="tag">이송 결정</span></h2>
+    <ol class="order-preview">
+      <li>이 사건을 리디지방법원 웹툰부로 이송한다.</li>
+      <li>이 법정의 기록 일체(원작 전 12권)는 이송받을 법원에 송부한다.</li>
+      <li>방청권은 따로 발부하지 않는다. 누구든지 방청할 수 있다.</li>
+    </ol>
+    <div class="actions">
+      <a class="btn" href="2027dokcham11/">결정서 열람</a>
+    </div>
   </section>
 
   <section class="card">
     <div class="step">사건 목록</div>
     <h2>선고 사건</h2>
     <ul class="docket">
+      <li><a href="2027dokcham11/">
+        <span class="no">2027독참11 <em class="new">NEW</em></span>
+        <span class="nm">「너희들은 변호됐다」 웹툰화 사건</span>
+        <span class="kd">이송 결정 · 2027. 1. 1. 이송</span><time>2026. 12. 19.</time></a></li>
       <li><a href="2026dokcham119/">
-        <span class="no">2026독참119 <em class="new">NEW</em></span>
+        <span class="no">2026독참119</span>
         <span class="nm">「너희들은 변호됐다」 2부 마감 사건</span>
         <span class="kd">감사 판결 · 성명 기재 시 발부</span><time>2026. 11. 9.</time></a></li>
       <li><a href="2026dokcham107/">
@@ -189,8 +196,8 @@ footer p{margin:4px 0}
 </main>
 
 <footer class="wrap">
-  <p>이 페이지는 도서출판 연필이 「너희들은 변호됐다」 독자를 위해 만든 이벤트 페이지이며, 실제 법원·국가기관과 관련이 없습니다.</p>
-  <p>© 펜슬프리즘(주) 연필</p>
+  <p>이 페이지는 「너희들은 변호됐다」 독자를 위해 만든 이벤트 페이지이며, 실제 법원·국가기관과 관련이 없습니다.</p>
+  <p>© 도서출판 연필 (Pencil Prism Inc.)</p>
 </footer>
 
 <script>
@@ -198,11 +205,6 @@ footer p{margin:4px 0}
   (function(){
     let n=null; try{ n=new URLSearchParams(location.search).get("n"); }catch(_){}
     if (n) location.replace("2026dokcham119/?n=" + encodeURIComponent(n));
-    document.getElementById("nameForm").addEventListener("submit", function(e){
-      e.preventDefault();
-      const v=document.getElementById("nameIn").value.trim();
-      location.href = v ? "2026dokcham119/?n=" + encodeURIComponent(v) : "2026dokcham119/";
-    });
   })();
 </script>
 
